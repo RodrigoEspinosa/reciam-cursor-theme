@@ -1,0 +1,43 @@
+{
+  "name": "reciam-theme",
+  "displayName": "Reciam",
+  "description": "A minimalist, monochromatic theme for Cursor/VSCode. Borderless, grayscale, distraction-free.",
+  "version": "1.0.0",
+  "publisher": "reciam",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "light",
+    "minimal",
+    "minimalist",
+    "monochrome",
+    "grayscale",
+    "borderless"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Reciam Light",
+        "uiTheme": "vs",
+        "path": "./themes/reciam-light.json"
+      },
+      {
+        "label": "Reciam Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/reciam-dark.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/reciam/reciam-cursor-theme"
+  },
+  "icon": "icon.png",
+  "license": "MIT"
+}
